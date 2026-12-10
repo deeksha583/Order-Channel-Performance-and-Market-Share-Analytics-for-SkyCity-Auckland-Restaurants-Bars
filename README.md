@@ -41,7 +41,7 @@ The data can show channel composition and formula-based profit differences. It c
 
 ### 2.1 Dataset and validation
 
-The analysis uses `data/processed/restaurants_kpi.csv`, containing 1,696 unique restaurant IDs. The source fields have no missing values for the required audit columns. Channel order counts sum exactly to `MonthlyOrders` for all 1,696 venues. Revenue and net-profit formula audits found no discrepancies greater than $1.
+The analysis uses, containing 1,696 unique restaurant IDs. The source fields have no missing values for the required audit columns. Channel order counts sum exactly to for all 1,696 venues. Revenue and net-profit formula audits found no discrepancies greater than $1.
 
 **Source share fields failed normalization.** The four supplied share columns sum to between 1.03 and 1.55 across venues; none sum to 1.00 within a 0.005 tolerance (0.5 percentage points). The earlier audit's 0.5 threshold was 0.5 on a 0–1 scale, equivalent to 50 percentage points, not 0.5 percentage points. Accordingly, all channel-share results in this report are recomputed from reconciled order counts; the supplied share columns are not used.
 
